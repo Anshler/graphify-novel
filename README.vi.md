@@ -24,6 +24,8 @@ Skill này sử dụng [graphify](https://github.com/safishamsi/graphify) bên d
 npx skills add Anshler/graphify-novel
 ```
 
+Hoặc [chạy thử graphify-novel trực tuyến](https://socialistic.ai/en/skill/graphify-novel-187383?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) từ tiền đề hoặc tệp chương (`.txt`/`.md`) để kiểm tra hồ sơ nhân vật và tính nhất quán trước khi cài `graphify` và dựng cấu trúc thư mục cục bộ.
+
 ---
 
 ## Cấu trúc project
