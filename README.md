@@ -26,6 +26,8 @@ This skill uses [graphify](https://github.com/safishamsi/graphify) under the hoo
 npx skills add Anshler/graphify-novel
 ```
 
+Or [try graphify-novel online](https://socialistic.ai/en/skill/graphify-novel-187383?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) with a premise or chapter file (`.txt`/`.md`) to test character profiles and continuity checks before installing `graphify` or setting up the project folders.
+
 ---
 
 ## Project structure
